@@ -2,272 +2,244 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Rida Khanoufi – UI Designer Portfolio</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
+  <title>Rida Khanoufi – UI Designer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- ====== Header / Hero ====== -->
-  <header class="header" id="home">
-    <nav class="nav">
-      <a href="#home" class="logo">Rida<span>.</span></a>
-
-      <button class="nav-toggle" aria-label="Toggle navigation">
-        <span></span><span></span>
-      </button>
-
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact" class="nav-cta">Contact</a></li>
-      </ul>
-    </nav>
-
-    <section class="hero">
-      <div class="hero-text reveal">
-        <p class="hero-kicker">UI Design • Figma • Frontend</p>
-        <h1>Hello, I’m <span>Rida Khanoufi</span></h1>
-        <p class="hero-subtitle">
-          Second-year UI design student in Agadir, Morocco, focused on
-          user-centered experiences and clean, modern interfaces.
-        </p>
-        <div class="hero-tags">
-          <span>Figma Proficient</span>
-          <span>User-Centered Design</span>
-          <span>Interface Development</span>
+  <div class="page">
+    <!-- Sidebar -->
+    <header class="sidebar">
+      <div class="profile">
+        <div class="avatar-wrapper">
+          <img
+            src="media/230.jpeg"
+            alt="Portrait of Rida Khanoufi"
+            class="avatar"
+          />
+          <span class="avatar-glow"></span>
         </div>
-        <div class="hero-actions">
-          <a href="#projects" class="btn primary">See My Projects</a>
-          <a href="YOUR_BEHANCE_LINK" target="_blank" class="btn ghost">
-            Behance Portfolio
-          </a>
+        <div>
+          <p class="role">UI Designer</p>
+          <p class="name">Rida<br />Khanoufi</p>
         </div>
       </div>
 
-      <div class="hero-visual reveal delay-1">
-        <div class="avatar-circle">
-          <div class="avatar-inner">
-            <span class="avatar-initials">RK</span>
+      <nav class="nav">
+        <button class="nav-link active" data-target="#hero">Home</button>
+        <button class="nav-link" data-target="#about">About</button>
+        <button class="nav-link" data-target="#work">Work</button>
+        <button class="nav-link" data-target="#contact">Contact</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p class="small-label">Availability</p>
+        <p class="badge-online">Accepting new projects</p>
+        <p class="small-label subtle">Based in Morocco · Remote friendly</p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content">
+      <!-- Hero -->
+      <section id="hero" class="section hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Portfolio 2025</p>
+          <h1>Minimal, thoughtful UI for digital products.</h1>
+          <p class="subtitle">
+            UI designer crafting clean interfaces with strong hierarchy, calm visuals, and a smooth
+            user experience across web and mobile.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn primary">See my projects</a>
+            <a href="#contact" class="btn ghost">Let’s work together</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <span class="meta-label">Focus</span>
+              <span class="meta-value">Product UI · Web · Mobile</span>
+            </div>
+            <div>
+              <span class="meta-label">Experience</span>
+              <span class="meta-value">3+ case‑study projects</span>
+            </div>
           </div>
         </div>
-        <div class="hero-pill">
-          Based in <strong>Agadir, Morocco</strong>
+
+        <!-- Hero visual with image collage -->
+        <div class="hero-visual">
+          <div class="hero-main-card">
+            <img
+              src="media/Whats-the-Difference-Between-UX-Design-vs.-UI-Design_@3x-1-scaled-3.jpg"
+              alt="Featured UI shot"
+              class="hero-main-image"
+            />
+            <div class="hero-main-overlay"></div>
+            <div class="hero-main-text">
+              <p class="hero-tagline">Selected UI explorations</p>
+              <p class="hero-chip">Figma · Design Systems</p>
+            </div>
+          </div>
+
+          <div class="hero-stack">
+            <figure class="hero-thumb-card">
+              <img
+                src="images/dashboard-shot.jpg"
+                alt="Dashboard interface preview"
+                class="hero-thumb-image"
+              />
+              <figcaption>Dashboard layout</figcaption>
+            </figure>
+            <figure class="hero-thumb-card">
+              <img
+                src="images/mobile-app-shot.jpg"
+                alt="Mobile app interface preview"
+                class="hero-thumb-image"
+              />
+              <figcaption>Mobile flow</figcaption>
+            </figure>
+          </div>
         </div>
-        <div class="hero-pill secondary">
-          Designing <strong>simple, thoughtful UI</strong>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section about">
+        <div class="section-header">
+          <p class="eyebrow">About</p>
+          <h2>Designing calm, clear interfaces.</h2>
         </div>
-      </div>
-    </section>
-  </header>
-
-  <!-- ====== About ====== -->
-  <section id="about" class="section">
-    <div class="section-header reveal">
-      <h2>About</h2>
-      <p>UI designer blending visual clarity with a structured process.</p>
-    </div>
-
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <p>
-          As a second-year UI design student, I explore how clear layouts,
-          strong typography, and meaningful interactions can make products
-          easier to use and more enjoyable.
-        </p>
-        <p>
-          I like working from quick sketches and wireframes in Figma to
-          detailed component libraries and handoff-ready interfaces for the
-          web.
-        </p>
-        <p>
-          My work often focuses on travel, food, and music products, where
-          every screen needs to tell a simple story.
-        </p>
-      </div>
-
-      <div class="about-highlights reveal delay-1">
-        <div class="highlight-card">
-          <span class="label">Focus</span>
-          <p>Product UI for web and mobile, built with systems thinking.</p>
+        <div class="about-grid">
+          <p>
+            Rida is a UI designer who blends structured layouts with soft visual details, keeping
+            every screen focused on clarity and readability for the user.
+          </p>
+          <p>
+            From early concepts to final components, each decision is grounded in hierarchy,
+            alignment, and motion that feels subtle but meaningful.
+          </p>
+          <div>
+            <ul class="tags">
+              <li>UI Design</li>
+              <li>Design Systems</li>
+              <li>Design Tokens</li>
+              <li>Responsive Web</li>
+            </ul>
+            <ul class="tags secondary">
+              <li>Micro‑interactions</li>
+              <li>Component Libraries</li>
+            </ul>
+          </div>
         </div>
-        <div class="highlight-card">
-          <span class="label">Strengths</span>
-          <p>Layouts, design systems, interaction states, and handoff.</p>
+      </section>
+
+      <!-- Work -->
+      <section id="work" class="section work">
+        <div class="section-header">
+          <p class="eyebrow">Selected work</p>
+          <h2>Case studies with visuals.</h2>
         </div>
-        <div class="highlight-card">
-          <span class="label">Tools</span>
-          <p>Figma, HTML, CSS, and basic JavaScript for prototypes.</p>
+
+        <div class="projects">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-image-wrapper">
+              <img
+                src="media/destinia.webp"
+                alt="Destitia travel platform UI"
+                class="project-image"
+              />
+            </div>
+            <div class="project-meta">
+              <p class="badge">Web · Travel</p>
+              <h3>Destitia – Moroccan travel platform</h3>
+              <p class="project-desc">
+                A bright, editorial‑style layout that helps users explore trips with large imagery,
+                clear filtering, and guided booking steps.
+              </p>
+              <ul class="chips">
+                <li>Responsive layout</li>
+                <li>Filter UI</li>
+                <li>Booking flow</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-image-wrapper">
+              <img
+                src="media/Capture d’écran 2025-12-03 à 09.45.36.png"
+                alt="Smart Chef cooking app UI"
+                class="project-image"
+              />
+            </div>
+            <div class="project-meta">
+              <p class="badge">Mobile · Food</p>
+              <h3>Smart Chef – Cooking companion app</h3>
+              <p class="project-desc">
+                A calm interface built for the kitchen, with step‑by‑step recipes, large tap targets,
+                and focus on contrast and legibility.
+              </p>
+              <ul class="chips">
+                <li>Onboarding</li>
+                <li>Recipe screens</li>
+                <li>Dark & light modes</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-image-wrapper">
+              <img
+                src="media/uu.png"
+                alt="Vinyl Echo e‑commerce UI"
+                class="project-image"
+              />
+            </div>
+            <div class="project-meta">
+              <p class="badge">Web · E‑commerce</p>
+              <h3>Vinyl Echo – Vinyl discovery website</h3>
+              <p class="project-desc">
+                A music‑driven interface highlighting album art, smooth browsing, and a minimal
+                checkout designed to feel easy and fast.
+              </p>
+              <ul class="chips">
+                <li>Product grid</li>
+                <li>Detail page</li>
+                <li>Checkout flow</li>
+              </ul>
+            </div>
+          </article>
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <!-- ====== Skills ====== -->
-  <section id="skills" class="section">
-    <div class="section-header reveal">
-      <h2>Skills</h2>
-      <p>From structure and flows to polished, responsive screens.</p>
-    </div>
-
-    <div class="skills-grid">
-      <article class="skill-card reveal">
-        <h3>UI Design</h3>
-        <ul>
-          <li>Design systems and reusable components</li>
-          <li>Responsive layouts for desktop and mobile</li>
-          <li>Visual hierarchy and spacing</li>
-          <li>Color, typography, and icon styling</li>
-        </ul>
-      </article>
-
-      <article class="skill-card reveal delay-1">
-        <h3>UX & Process</h3>
-        <ul>
-          <li>User flows and information structure</li>
-          <li>Wireframes and early explorations</li>
-          <li>Iterative design with feedback loops</li>
-          <li>Storytelling in case studies</li>
-        </ul>
-      </article>
-
-      <article class="skill-card reveal delay-2">
-        <h3>Interface Development</h3>
-        <ul>
-          <li>Semantic HTML and clean structure</li>
-          <li>Modern CSS with Flexbox and Grid</li>
-          <li>Micro-interactions in JavaScript</li>
-          <li>Developer-friendly design handoff</li>
-        </ul>
-      </article>
-    </div>
-  </section>
-
-  <!-- ====== Projects ====== -->
-  <section id="projects" class="section">
-    <div class="section-header reveal">
-      <h2>Projects</h2>
-      <p>Case studies from travel, cooking, and music products.</p>
-    </div>
-
-    <div class="projects-grid">
-      <!-- Destitia -->
-      <article class="project-card reveal">
-        <div class="project-image">
-          <img src="media/destinia.webp" alt="Destitia – Moroccan travel website UI" />
+      <!-- Contact -->
+      <section id="contact" class="section contact">
+        <div class="section-header">
+          <p class="eyebrow">Contact</p>
+          <h2>Share your next product brief.</h2>
         </div>
-        <div class="project-tag">Destitia · Travel Website</div>
-        <h3>Destitia – Moroccan Travel Website</h3>
-        <p>
-          A travel experience for exploring Morocco with simple cards, clear
-          filtering, and large imagery to highlight destinations.
-        </p>
-        <ul class="project-meta">
-          <li>Homepage and search flow for trips</li>
-          <li>Design system with cards, filters, and chips</li>
-          <li>Responsive layouts for desktop and mobile</li>
-        </ul>
-        <a href="YOUR_DESTITIA_BEHANCE_LINK" target="_blank" class="link-inline">
-          View Destitia on Behance ↗
-        </a>
-      </article>
-
-      <!-- Smart Chef -->
-      <article class="project-card reveal delay-1">
-        <div class="project-image">
-          <img src="media/Capture d’écran 2025-12-03 à 09.45.36.png" alt="Smart Chef – cooking app UI" height="180"/>
+        <div class="contact-grid">
+          <p>
+            Open to UI work with product teams, agencies, and founders who care about calm, clear
+            digital experiences.
+          </p>
+          <div class="contact-info">
+            <a href="mailto:rida.khanoufi@example.com" class="contact-link">
+              rida.khanoufi@example.com
+            </a>
+            <p class="contact-note">Portfolio and detailed case studies available on request.</p>
+          </div>
         </div>
-        <div class="project-tag">Smart Chef · Cooking App</div>
-        <h3>Smart Chef – Cooking App</h3>
-        <p>
-          A mobile app that helps people cook with what they already have,
-          using clear navigation and friendly recipe cards.
-        </p>
-        <ul class="project-meta">
-          <li>Onboarding and home experience</li>
-          <li>Recipe details and step-by-step flows</li>
-          <li>Components and variants in Figma</li>
-        </ul>
-        <a href="YOUR_SMARTCHEF_BEHANCE_LINK" target="_blank" class="link-inline">
-          View Smart Chef on Behance ↗
-        </a>
-      </article>
+      </section>
 
-      <!-- Vinyl Echo -->
-      <article class="project-card reveal delay-2">
-        <div class="project-image">
-          <img src="media/uu.png" alt="Vinyl Echo – vinyl website UI" />
-        </div>
-        <div class="project-tag">Vinyl Echo · Vinyl Website</div>
-        <h3>Vinyl Echo – Vinyl Website</h3>
-        <p>
-          A music and vinyl experience focused on mood, contrast, and simple
-          browsing for albums and curated playlists.
-        </p>
-        <ul class="project-meta">
-          <li>Landing page and product pages</li>
-          <li>Grid-based layouts for album cards</li>
-          <li>Interaction states for hover and filters</li>
-        </ul>
-        <a href="YOUR_VINYLECHO_BEHANCE_LINK" target="_blank" class="link-inline">
-          View Vinyl Echo on Behance ↗
-        </a>
-      </article>
-    </div>
-  </section>
-
-  <!-- ====== Contact ====== -->
-  <section id="contact" class="section">
-    <div class="section-header reveal">
-      <h2>Contact</h2>
-      <p>Let’s talk about your next product or collaboration.</p>
-    </div>
-
-    <div class="contact-grid">
-      <div class="contact-text reveal">
-        <p>
-          Open to internships, collaborations, and freelance projects where
-          thoughtful UI and clear flows are important.
-        </p>
-        <ul class="contact-list">
-          <li><span>Location</span> Agadir, Morocco</li>
-          <li><span>Focus</span> UI Design, Systems, Frontend basics</li>
-        </ul>
-        <div class="contact-links">
-          <a href="mailto:rida.khanoufi@example.com" class="btn primary">
-            Email Me
-          </a>
-          <a href="YOUR_BEHANCE_LINK" target="_blank" class="btn ghost">
-            Behance
-          </a>
-        </div>
-      </div>
-
-      <form class="contact-form reveal delay-1" autocomplete="off">
-        <div class="field">
-          <label for="name">Name</label>
-          <input id="name" type="text" placeholder="Your name" required />
-        </div>
-        <div class="field">
-          <label for="email">Email</label>
-          <input id="email" type="email" placeholder="you@email.com" required />
-        </div>
-        <div class="field">
-          <label for="message">Message</label>
-          <textarea id="message" rows="4" placeholder="Tell me about your project" required></textarea>
-        </div>
-        <button type="submit" class="btn primary full-width">
-          Send Message
-        </button>
-        <p class="form-status" aria-live="polite"></p>
-      </form>
-    </div>
-  </section>
-
-  <!-- ====== Footer ====== -->
-  <footer class="footer">
-    <p>© <span id="year"></span> Rida Khanoufi. Crafted with care.</p>
-  </footer>
+      <footer class="footer">
+        <span>© 2025 · Rida Khanoufi</span>
+        <span>UI Designer · Portfolio</span>
+      </footer>
+    </main>
+  </div>
 
   <script src="script.js"></script>
 </body>
